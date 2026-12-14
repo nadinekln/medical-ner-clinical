@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "tp": {
+      "Chemical": 3117,
+      "Disease": 2330
+    },
+    "fn": {
+      "Disease": 599,
+      "Chemical": 231
+    },
+    "fp": {
+      "Chemical": 303,
+      "Disease": 690
+    }
+  },
+  "error_types": {
+    "missed_entity": 830,
+    "spurious_entity": 993
+  },
+  "oov_errors": []
+}

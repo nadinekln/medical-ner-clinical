@@ -1,0 +1,202 @@
+[
+  {
+    "path": ".gitignore",
+    "size_bytes": 136,
+    "sha256": "c48a49dff2194d41e180b760bb21bdd3425ee30a0a39956c186348540dafa959"
+  },
+  {
+    "path": ".pytest_cache/.gitignore",
+    "size_bytes": 37,
+    "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+  },
+  {
+    "path": ".pytest_cache/CACHEDIR.TAG",
+    "size_bytes": 191,
+    "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+  },
+  {
+    "path": ".pytest_cache/README.md",
+    "size_bytes": 302,
+    "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+  },
+  {
+    "path": ".pytest_cache/v/cache/nodeids",
+    "size_bytes": 227,
+    "sha256": "d1913a40980a8c7456e50d8c0e2cd3943051e79ca5d509871df4643b3dcd2bd3"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 5281,
+    "sha256": "9af5caa37054df4036292820682083ab2bc5209a322248ddaac1ad0ff209b64b"
+  },
+  {
+    "path": "app/main.py",
+    "size_bytes": 9306,
+    "sha256": "b8e61ff29adca9db3c8e861e52f957b9b883fce54566ceed4b42fa4b22560b28"
+  },
+  {
+    "path": "docs/TECHNICAL_NOTES.md",
+    "size_bytes": 1477,
+    "sha256": "fdb765da8673b873b3caf4292419ed613a71e01ceb620048cac21b44e0bffe56"
+  },
+  {
+    "path": "models/README.md",
+    "size_bytes": 307,
+    "sha256": "5da8ca23873221c41523040661d143b52882ce343defcc08a5eaba980203ade0"
+  },
+  {
+    "path": "models/bilstm_crf/best_model.pt",
+    "size_bytes": 10265525,
+    "sha256": "343d9afc5735b6db049d56eb9c0bcd00ae4deede805b9348292a07cda73acf27"
+  },
+  {
+    "path": "models/transformers/bert_best.pt",
+    "size_bytes": 430975755,
+    "sha256": "1c75049a864364d58a1ca0a2e9636e64bab8b3df4db2b8c650cbb282fe52afd7"
+  },
+  {
+    "path": "models/transformers/biobert_best.pt",
+    "size_bytes": 430976370,
+    "sha256": "bf25e00d6de88f713d98fe92aec03317b7d847004541aa832b64cf84115888f9"
+  },
+  {
+    "path": "models/transformers/pubmedbert_best.pt",
+    "size_bytes": 435664857,
+    "sha256": "f750d5304ab2aea59cdfa13585e7120a52cdfc7148eb5bdade5f59c1893081b2"
+  },
+  {
+    "path": "pyproject.toml",
+    "size_bytes": 362,
+    "sha256": "ce08a480d98fb5fcbe6a540ef56629aea7b24796ec8784e3717d69acf1ffec0d"
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 94,
+    "sha256": "cc9c3ef8351f0b78b98f757d3ed6b0146844e4ce7e21cc989e3c7d7736497493"
+  },
+  {
+    "path": "research_archive/evaluate_original.py",
+    "size_bytes": 7058,
+    "sha256": "40743f4bdc96c833cb2e23d7b1348c74d88417ce491e80f37fdae88fbe8f1448"
+  },
+  {
+    "path": "research_archive/notebooks/download_data(1).ipynb",
+    "size_bytes": 280009,
+    "sha256": "45c31dba10dfa010777eb4198561ce1ff9cb6058e4b22c4f1ce69a46f979b984"
+  },
+  {
+    "path": "research_archive/notebooks/evaluation_notebook(1).ipynb",
+    "size_bytes": 406051,
+    "sha256": "ede66cc0dba8aa55e27520c10f05545353578f8c12afae2bb0e85ebb14f270fd"
+  },
+  {
+    "path": "research_archive/notebooks/preprocess.ipynb",
+    "size_bytes": 193753,
+    "sha256": "92466cdf88cdc8b342a4a9e8290c8f28cfaf921c804fa520530ce171907d74d8"
+  },
+  {
+    "path": "research_archive/notebooks/train_bilstm.ipynb",
+    "size_bytes": 250067,
+    "sha256": "5547ad24dede48ce7e3133bd39a3c55738c86218a4c5092b7bdbf52851000984"
+  },
+  {
+    "path": "research_archive/notebooks/train_transformer.ipynb",
+    "size_bytes": 3812467,
+    "sha256": "b776db2f9f4265817abb794d80b9ea67c7a6ac820a2fde781dfee7318b9f1148"
+  },
+  {
+    "path": "research_archive/original_app/about.py",
+    "size_bytes": 6692,
+    "sha256": "db8af9ce6cef1dd8aa0d4eb60f2be23bfbb3fe89662116e43d8a72c3c449f956"
+  },
+  {
+    "path": "research_archive/original_app/comparison.py",
+    "size_bytes": 12917,
+    "sha256": "254f29c0675705e8804576a86efb3b28cf0c9a1a748deb7a5c1237d3f5eb22a7"
+  },
+  {
+    "path": "research_archive/original_app/demo.py",
+    "size_bytes": 7374,
+    "sha256": "adf8de94b5ff85636a71264577b1288ee915d67c5ec022f61c933db3e3c06b32"
+  },
+  {
+    "path": "research_archive/original_app/error_explorer.py",
+    "size_bytes": 11932,
+    "sha256": "30c0a6e1f9ef1c595a4baa0050b87a79bc179c623451a91d07b5b9a697bb4e28"
+  },
+  {
+    "path": "research_archive/original_app/main.py",
+    "size_bytes": 9631,
+    "sha256": "d80fd3c8976da83d29fd6f4c1d188da8334fc3359382cea552609fbc23f3d1b2"
+  },
+  {
+    "path": "research_archive/original_app/model_loader.py",
+    "size_bytes": 14333,
+    "sha256": "5d458133b6b600f92b5e5ec87878a3c9c646c6c72149f678e5fbb0a06af8021e"
+  },
+  {
+    "path": "results/metrics/bert_results.json",
+    "size_bytes": 3346396,
+    "sha256": "edaef04977831ee4fabda7b9f0e7c6cd49fd4c051a182461cf7654480070f4ef"
+  },
+  {
+    "path": "results/metrics/bilstm_crf_results.json",
+    "size_bytes": 4499,
+    "sha256": "98ac0aef45fbe5c89a6cf0eb0ccf7645b7f4f8e07f3c8295dfcd494a031ebd6d"
+  },
+  {
+    "path": "results/metrics/biobert_results.json",
+    "size_bytes": 3355362,
+    "sha256": "4888969603feb0ad65528a8cd479260b29c989f5eb095ecdb147d80842a563eb"
+  },
+  {
+    "path": "results/metrics/comparison_summary.json",
+    "size_bytes": 560,
+    "sha256": "8054db663ee244055ebc8508975970d927c21b3c76e88d67a1874f88bc7c6ad9"
+  },
+  {
+    "path": "results/metrics/error_analysis_bert.json",
+    "size_bytes": 1254,
+    "sha256": "c71aae5a293a3fa210b5b8f67bc00530aefa064a30d41434272f2e36ba967b59"
+  },
+  {
+    "path": "results/metrics/error_analysis_biobert.json",
+    "size_bytes": 328,
+    "sha256": "93a27652269ea3fa2d85bba3110d193a53109d5ec6f2820d6956cd34c0cd5c97"
+  },
+  {
+    "path": "results/metrics/error_analysis_pubmedbert.json",
+    "size_bytes": 329,
+    "sha256": "d6dd794b74363e9d7cc792be1f9b223e7288570c9e017c3265df84c7eb71f626"
+  },
+  {
+    "path": "results/metrics/pubmedbert_results.json",
+    "size_bytes": 3434727,
+    "sha256": "92b7b75644b6ad7f0551d3016cea743bf5b24f6a7226332e06a1afc7adb1b1a2"
+  },
+  {
+    "path": "src/__init__.py",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/config.py",
+    "size_bytes": 1541,
+    "sha256": "2270e172cf8860d68e6c45ac85dcbc1218f6b4e5a27e6823c7fd1099651903f4"
+  },
+  {
+    "path": "src/inference.py",
+    "size_bytes": 3915,
+    "sha256": "ec7a5d11e926544379346abb79966e88fdf7baf15de560524c70489c3ed6de47"
+  },
+  {
+    "path": "src/metrics.py",
+    "size_bytes": 1484,
+    "sha256": "024906c007cb558d7a506804423e8248a15bc2e535b912a3b66823d69602314f"
+  },
+  {
+    "path": "tests/test_core.py",
+    "size_bytes": 1165,
+    "sha256": "7353a2637e716d4b920a37900e323da09338ba17c34b0558693fbe6f26ee3c8e"
+  }
+]

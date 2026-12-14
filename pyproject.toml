@@ -1,0 +1,16 @@
+[project]
+name = "medical-ner-clinical"
+version = "1.0.0"
+description = "Research prototype for biomedical named entity recognition on BC5CDR"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.32,<2",
+  "torch>=2.1",
+  "transformers>=4.38,<5",
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "scikit-learn>=1.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

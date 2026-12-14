@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+
+# Model checkpoints
+/models/transformers/*.pt
+/models/bilstm_crf/*.pt
